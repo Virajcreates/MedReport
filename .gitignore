@@ -1,0 +1,57 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Virtual environment
+venv/
+env/
+.venv/
+
+# Model checkpoints (too large for GitHub)
+*.pt
+*.pth
+*.bin
+*.onnx
+*.safetensors
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Output & log files
+*.log
+app_error.txt
+v4_output.txt
+v5_output.txt
+compare_output.txt
+extract_output.txt
+
+# Large dataset images (keep metadata, exclude raw images)
+tests_dataset/images/
+test_images/
+benchmark_images/
+
+# Generated reports / PDFs
+Radiology_Report_*.pdf
+
+# Word documents (project reports, not source code)
+Docx/
+Project_Report*.docx
+paper.zip

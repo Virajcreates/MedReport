@@ -1,0 +1,12 @@
+{
+  "vit_model": "microsoft/rad-dino",
+  "language_model": "microsoft/biogpt",
+  "BLEU-1": 0.1818,
+  "BLEU-2": 0.1165,
+  "BLEU-3": 0.0793,
+  "BLEU-4": 0.0561,
+  "ROUGE1": 0.3323,
+  "ROUGE2": 0.1481,
+  "ROUGEL": 0.2042,
+  "METEOR": 0.2703
+}

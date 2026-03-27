@@ -1,0 +1,10 @@
+flask
+flask-cors
+torch
+torchvision
+transformers
+Pillow
+numpy
+requests
+nltk
+rouge-score
